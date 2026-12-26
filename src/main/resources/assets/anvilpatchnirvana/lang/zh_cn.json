@@ -1,0 +1,18 @@
+{
+  "anvilpatchnirvana.configuration.title": "%s 设置",
+  "anvilpatchnirvana.configuration.section.anvilpatchnirvana.server.toml": "铁砧规则",
+  "anvilpatchnirvana.configuration.section.anvilpatchnirvana.server.toml.title": "%s 铁砧规则",
+  "anvilpatchnirvana.configuration.levelCap": "等级上限",
+  "anvilpatchnirvana.configuration.levelCap.tooltip": "修理或合并物品的费用必须低于此等级。设为 -1 可取消限制。安装 Apotheosis 时此项无效。",
+  "anvilpatchnirvana.configuration.costIncreaseSetting": "累积费用",
+  "anvilpatchnirvana.configuration.costIncreaseSetting.tooltip": "“保留”会收取并增加累积费用。“修理时不增加”仍收取已有费用。“仅附魔”在修理时既不收取也不增加。“忽略”对所有操作都不收取也不增加。",
+  "anvilpatchnirvana.configuration.mode.keep": "保留",
+  "anvilpatchnirvana.configuration.mode.remove_repair_scaling": "修理时不增加",
+  "anvilpatchnirvana.configuration.mode.enchantment_only": "仅附魔",
+  "anvilpatchnirvana.configuration.mode.remove": "忽略",
+  "anvilpatchnirvana.configuration.breakEnchantLevelCap": "保留超限附魔",
+  "anvilpatchnirvana.configuration.breakEnchantLevelCap.tooltip": "允许保留已有的超限等级。合并两个满级附魔仍无法突破等级上限。",
+  "anvilpatchnirvana.configuration.breakChance": "铁砧损坏概率",
+  "anvilpatchnirvana.configuration.breakChance.tooltip": "生存模式下每次使用铁砧后损坏一个阶段的概率。原版为 0.12。",
+  "anvilpatchnirvana.cost.short": "费用：%s 级"
+}

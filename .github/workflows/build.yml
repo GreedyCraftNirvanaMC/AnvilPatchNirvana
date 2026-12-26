@@ -26,5 +26,5 @@ jobs:
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
 
-      - name: Build with Gradle
-        run: ./gradlew build
+      - name: Build and run the anvil GameTests
+        run: ./gradlew build runGameTestServer

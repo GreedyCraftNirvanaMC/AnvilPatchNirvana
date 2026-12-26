@@ -1,0 +1,18 @@
+{
+  "anvilpatchnirvana.configuration.title": "%s settings",
+  "anvilpatchnirvana.configuration.section.anvilpatchnirvana.server.toml": "Anvil rules",
+  "anvilpatchnirvana.configuration.section.anvilpatchnirvana.server.toml.title": "%s anvil rules",
+  "anvilpatchnirvana.configuration.levelCap": "Level limit",
+  "anvilpatchnirvana.configuration.levelCap.tooltip": "Repairs and merges must cost less than this many levels. Set to -1 for no limit. Apotheosis disables this limit.",
+  "anvilpatchnirvana.configuration.costIncreaseSetting": "Prior work penalty",
+  "anvilpatchnirvana.configuration.costIncreaseSetting.tooltip": "Keep charges and raises the penalty on every operation. Fixed repair penalty charges it for repairs but raises it only for enchantments. Enchantments only ignores it on repairs. Ignore never charges or raises it.",
+  "anvilpatchnirvana.configuration.mode.keep": "Keep",
+  "anvilpatchnirvana.configuration.mode.remove_repair_scaling": "Fixed repair penalty",
+  "anvilpatchnirvana.configuration.mode.enchantment_only": "Enchantments only",
+  "anvilpatchnirvana.configuration.mode.remove": "Ignore",
+  "anvilpatchnirvana.configuration.breakEnchantLevelCap": "Keep overlevel enchantments",
+  "anvilpatchnirvana.configuration.breakEnchantLevelCap.tooltip": "Preserve levels above an enchantment's usual maximum. Combining two max-level enchantments still cannot exceed it.",
+  "anvilpatchnirvana.configuration.breakChance": "Anvil damage chance",
+  "anvilpatchnirvana.configuration.breakChance.tooltip": "Chance of damaging the anvil by one stage per survival use. The vanilla value is 0.12.",
+  "anvilpatchnirvana.cost.short": "Cost: %s"
+}

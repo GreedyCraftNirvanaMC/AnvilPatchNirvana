@@ -49,6 +49,7 @@ neoForge {
 
         gameTestServer {
             type = "gameTestServer"
+            gameDirectory = layout.buildDirectory.dir('gametest').get().asFile
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 
@@ -105,7 +106,7 @@ publishing {
     }
     repositories {
         maven {
-            url "file://${project.projectDir}/repo"
+            url = "file://${project.projectDir}/repo"
         }
     }
 }
@@ -119,4 +120,10 @@ idea {
         downloadSources = true
         downloadJavadoc = true
     }
+}
+
+tasks.named('jar', Jar) {
+    // GameTest 只在开发环境注册，发行包不携带测试代码和空结构。
+    exclude 'com/gctn/anvilpatchnirvana/tests/**', 'data/anvilpatchnirvana/structure/empty.nbt'
+    from(['LICENSE.md', 'TEMPLATE_LICENSE.txt']) { into 'META-INF' }
 }
