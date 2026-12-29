@@ -50,6 +50,14 @@ Use the included Gradle wrapper and JDK 21. The project pins NeoForge 21.1.268 w
 
 The six GameTests use real anvil menus and cover all penalty modes, experience checks, material consumption, damage chance, enchantment conflicts and level limits, renaming, stackable books and integer saturation. GameTest classes and the empty test structure are excluded from the release JAR in `build/libs`. The optional [MCP Test](https://github.com/GreedyCraftNirvanaMC/mcptest-1.21.1) client bridge belongs only in a local development instance.
 
+## GitHub Actions
+
+[Build](https://github.com/GreedyCraftNirvanaMC/AnvilPatchNirvana/actions/workflows/build.yml) runs the Gradle build and GameTests on branch pushes and pull requests. Each successful run keeps its verified runtime JAR for seven days.
+
+Use **Run workflow** under [CurseForge](https://github.com/GreedyCraftNirvanaMC/AnvilPatchNirvana/actions/workflows/curseforge.yml) to preview a tag such as `beta-1.0.0`. The preview builds and checks `anvilpatchnirvana-1.21.1-1.0.0.jar` without uploading to CurseForge. The version in the JAR follows the tag and keeps the Minecraft version prefix.
+
+To enable publishing, set the Actions variable `CURSEFORGE_PROJECT_ID` to the numeric ID of the AnvilPatchNirvana project and grant this repository access to the `CURSEFORGE_TOKEN` Actions secret. Update [CHANGELOG.md](CHANGELOG.md) before creating a release tag. Pushing a new `alpha-X.Y.Z`, `beta-X.Y.Z` or `release-X.Y.Z` tag publishes the verified JAR with the corresponding release type for NeoForge on both client and server.
+
 ## License
 
 The original mod is distributed under the [MIT license](LICENSE.md). The NeoForge MDK retains its [template license](TEMPLATE_LICENSE.txt). Both notices are included in the JAR.
